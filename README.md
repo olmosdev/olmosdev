@@ -12,11 +12,11 @@
 
 ###
 
-<p align="left">🏫 I am a Computer Engineering student at CUCEI (University of Guadalajara) currently in my tenth semester</p>
+<p align="left">🏫 I am a Computer Engineering student at CUCEI (University of Guadalajara) currently enrolled in the last semesters of university.</p>
 
 ###
 
-<p align="left">🌱 I’m currently learning Django, Spring Boot, .Net, AWS and Docker</p>
+<p align="left">🌱 Learning something new very frequently</p>
 
 ###
 
