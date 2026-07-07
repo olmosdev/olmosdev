@@ -12,7 +12,7 @@
 
 ###
 
-<p align="left">🏫 I am a Computer Engineering student at CUCEI (University of Guadalajara) currently enrolled in the last semesters of university.</p>
+<p align="left">🏫 Recent Computer Engineering graduate from the University of Guadalajara (CUCEI), with a strong interest in software development and technology.</p>
 
 ###
 
